@@ -1,0 +1,6 @@
+import requests
+import json
+
+# Fetch chart data
+url = 'https://tds-ga6.ds.study.iitm.ac.in/chart' # or appropriate endpoint
+# Extract values and format as JSON
